@@ -21,3 +21,5 @@ If after running the Gunkolle.ahk you can't find the window change `LastXS=` , `
 
 ## Original wiki: https://github.com/dice4321/Gunkolle/wiki#
 
+### No need to setup A macro
+
