@@ -18,6 +18,7 @@ If it tells "Could not find DollList\**%Doll%**, exit and redo config.", just ch
 
 If after running the Gunkolle.ahk you can't find the window change `LastXS=` , `LastYS=` values to 0 both.
 
+If you want to resend AutoBattle, make sure to turn it on in config.
 
 ## Original wiki: https://github.com/dice4321/Gunkolle/wiki#
 
